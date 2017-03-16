@@ -73,3 +73,6 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 ## 3.5. Existem relações de herança entre essas classes?
 
 Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Estados.
+
+
+
